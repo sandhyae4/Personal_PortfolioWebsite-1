@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sandhya | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar hidden" id="sidebar">
+  <a onclick="openSection('about')">About</a>
+  <a onclick="openSection('skills')">Skills</a>
+  <a onclick="openSection('projects')">Projects</a>
+  <a onclick="openSection('contact')">Contact</a>
+</div>
+
+<!-- HOME -->
+<section id="home" class="home">
+  <h1>Hello, I’m <span>DEVARA SANDHYA</span></h1>
+  <p>Python | NLP | Data Analytics | Frontend</p>
+  <button class="glow-btn blink" onclick="showSidebar()">Explore Me</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section card hidden">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate developer interested in Python, NLP, data visualization,
+    and building meaningful user-friendly applications.
+  </p>
+  <p>My core strength lies in <b>Python</b>, <b>Natural Language Processing (NLP)</b>,
+      and <b>Data Analytics</b>. I enjoy transforming raw data into insights and
+      creating intelligent systems that solve real-world problems
+	</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section hidden">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="skill">Python</div>
+    <div class="skill">NLP</div>
+    <div class="skill">Machine Learning</div>
+    <div class="skill">Power BI</div>
+    <div class="skill">HTML & CSS</div>
+    <div class="skill">JavaScript</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section hidden">
+  <h2>Projects</h2>
+  <div class="grid">
+
+    <div class="skill">
+      <h3>Eco-Friendly Product Classifier</h3>
+      <p>NLP based classification system using Python.</p>
+    </div>
+
+    <div class="skill">
+      <h3>Top 10 Companies Dashboard</h3>
+      <p>Data analytics dashboard using Power BI & Python.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section card hidden">
+  <h2>Contact</h2>
+  <input type="text" placeholder="Your Name">
+  <input type="email" placeholder="Your Email">
+  <textarea placeholder="Message"></textarea>
+  <button class="glow-btn">Send</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
